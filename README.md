@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Qamar Ul Din 👋
 
-<!--
-**beingqamarr/beingqamarr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm learning Data Analytics from scratch and building real-world projects using:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Microsoft Excel
+- Power Query
+- Power BI
+- SQL
+- Python (Learning)
+
+## 📁 Current Projects
+
+- Sales Dashboard
+- HR Dashboard
+- Finance Dashboard
+- Inventory Dashboard
+- Data Cleaning
+
+## 🎯 Goal
+
+Become an International Freelance Data Analyst.
+
+## 📫 Contact
+
+LinkedIn: https://www.linkedin.com/in/beingqamarr/
+Email: qamardin938@gmail.com
